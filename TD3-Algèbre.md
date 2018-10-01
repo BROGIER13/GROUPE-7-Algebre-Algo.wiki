@@ -1,0 +1,3 @@
+Compte-rendu TD3 Algèbre Groupe 7
+
+Le cours sur les relations d'ordres est en général compris, sauf quelques hésitations au sujet de max, borne inf / min, borne sup ainsi que sur ce que signifie élément minimal . Ce sont plus la notion de "bien fondée" et la rédaction par l'absurde qui nous a été compliquée. Nous avons remarqué que ce TD nous a pris plus de temps que les précédents, sûrement parce que nous avons trouvé les questions et les éléments à manipuler plus abstrait.
