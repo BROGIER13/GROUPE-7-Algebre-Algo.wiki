@@ -1,3 +1,5 @@
+Compte rendu de l'exercice challenge:
+
 Tout d'abord, nous n'avons pas eu de soucis pour se réunir et tout les membres du groupe étaient présents.
 Ensuite, tout les tris étudié en TD et en cours ont été compris par l'ensemble du groupe. 
 Enfin, pour l'exercice challenge, nous avons rencontrés 2 problèmes:
