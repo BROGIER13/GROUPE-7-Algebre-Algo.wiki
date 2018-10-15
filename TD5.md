@@ -1,0 +1,1 @@
+Nous nous sommes réunis ce lundi 15 octobre. Nous avons chacun compris le cours sur les l.c.i. et nous avons pu l'appliquer à cette exercice challenge. Rien de particulier à relever.
