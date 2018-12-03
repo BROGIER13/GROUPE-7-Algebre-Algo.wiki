@@ -1,0 +1,1 @@
+Nous avons pu tous nous réunir jeudi pour faire l'exercice challenge. Le cours est plutôt clair dans l'ensemble, ils manquent un peu de pratique et d'entraînement pour certains de nous. L'exercice challenge était clair et plutôt facile grâce au TD.
